@@ -40,11 +40,17 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   #### Screenshot(s) van de eerste pagina (small screen): 
   Homepage  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-1pagina.png" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-1.1pagina.png" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-1.2pagina.png" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-1.3pagina.png" width="375px" alt="omschrijving van de pagina">
 
   #### Screenshot(s) van de tweede pagina (small screen):
    
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-2pagina.png" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-2.1pagina.png" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-2.2pagina.png" width="375px" alt="omschrijving van de pagina">
+  <img src="readme-images/screenshot-2.3pagina.png" width="375px" alt="omschrijving van de pagina">
  
 </details>
 
@@ -57,7 +63,13 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   ### Bevindingen
   Lijst met je bevindingen die in de test naar voren kwamen:
+  1: Tijdens de toegankelijkheids test heb ik eerst gekeken hoe het was om de site te gebruiken met een beperking. eerst had ik een bril op waardoor ik een stuk minder kon zien. Dit maakte het wel lastiger om de site te gebruiken maar de site is al redelijk goed ingericht en de kleuren staan goed tegenover elkaar. O
 
+  Verder heb ik nog geprobeerd om de site te gebruiken met mijn vingers aan elkaar door een elastieken band waardoor typen een stuk lastiger ging. Maar ook dit was niet echt een probleem voor de site omdat de meeste buttons in het midden zitten en je voor de rest voornamelijk scrolled door de website wat ook niet al te moeilijk is.
+
+  Als laatste heb ik de site nog gechecked met een speciale website die toegankelijkheid test. De Porsche site scoorde hierop met 70% een ruim voldoende. Ik denk dat dit best goed is als ik het vergelijk met resultaten van andere websites. De verbeterpunten zaten hem vooral in de toegankelijkheid voor de screenreader omdat bepaalde Linkteksten niet duidelijk genoeg waren. Ik denk dat dit voor een website die hoogstwaarschijnlijk gemaakt is met een pagebuilder een best goede uitkomst is.
+
+  <img src="readme-images/toegankelijkheidstest.png" width="375px" alt="resultaat van de toegankelijkheids test">
 </details>
 
 
@@ -68,13 +80,10 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
   ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
+  <img src="readme-images/breakdown-schets.png" width="375px" alt="breakdown van de hele pagina">
 
   ### dynamisch deel (bijv menu): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
-
-  ### wellicht nog een dynamisch deel (bijv filter): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
+  <img src="readme-images/breakdown-navigatie.png" width="375px" alt="breakdown van een dynamisch deel">
 
 </details>
 
@@ -104,10 +113,9 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   ### Verslag van meeting
   hier na afloop snel de uitkomsten van de meeting vastleggen
 
-  - punt 1
-  - punt 2
-  - nog een punt
-  - ...
+  - Elke section een H2 geven voor screenreader
+  - JS alleen in JS bestand en niet in HTML
+  - Nav binnen Header
 
 </details>
 
